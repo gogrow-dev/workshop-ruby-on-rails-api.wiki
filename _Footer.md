@@ -1,1 +1,0 @@
-[Next: 2. Users Authentication](https://github.com/gogrow-dev/workshop-ruby-on-rails-api/wiki/2.-Users-Authentication)
